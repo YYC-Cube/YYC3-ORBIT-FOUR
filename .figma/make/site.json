@@ -1,0 +1,10 @@
+{
+  "description": "우주를 테마로 한 당구대와 큐, 4개의 당구공을 2개·1개·1개 그룹으로 구분해 보여주는 디자인을 제공합니다.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
