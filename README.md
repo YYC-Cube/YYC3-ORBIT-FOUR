@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 ORBIT / FOUR 是一份韩语界面的宇宙主题 4 球开伦（carom）桌球套装概念设计研究页：全套 SVG 正交三视图桌球台图纸 + 四件装备卡（双星 Binary Stars / 星云 Nebula / 月球 Lunar / 轨道球杆 Vector Cue），点击卡片弹出原生 `<dialog>` 详情。React 19 + Vite 8，纯静态、零图片资源。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
