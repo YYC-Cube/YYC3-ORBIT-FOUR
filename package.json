@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-orbit-four", "ai-family", "arcade", "coverage-gated", "game", "orbit", "puzzle", "space", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
